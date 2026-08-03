@@ -10,4 +10,6 @@ add_executable(
         Ejer2G/PilaRec.h
         Ejer3G/ColaBanco.c
         Ejer3G/ColaBanco.h
+        Ejer4G/ColaDato.c
+        Ejer4G/ColaDato.h
 )
