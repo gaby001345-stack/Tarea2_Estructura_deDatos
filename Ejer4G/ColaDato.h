@@ -2,7 +2,8 @@
 #define T2_S2_GABRIELAP_62511124_COLADATO_H
 #include <stdio.h>
 #include <stdlib.h>
-
+//tomando en cuenta en como se forma una cola, definimos nuestra
+//estructura y variables necesarias
 typedef struct Cola {
     int primero;
     int ultimo;

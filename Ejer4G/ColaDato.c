@@ -15,6 +15,7 @@ int main() {
         fflush(stdin);
         scanf("%d",&opcion);
 
+        //Ingresas el caractes que quieres en la cola
         if (opcion==1) {
             printf("Escriba el caracter a insertar: \n");
             fflush(stdin);
@@ -23,6 +24,7 @@ int main() {
             printf("Caracter '%c' insertado con exito.\n",caracter);
             printf("------------------------------------------\n");
         }
+        //Muestra La cola ya sea que tenga o no caracteres
         else if (opcion==2) {
             if (isEmpty(miCola)==1) {
                 printf("La Cola se encuentra vacia.\n");
@@ -40,9 +42,11 @@ int main() {
                 printf("--------------------------------------\n");
             }
         }
+        //Sales del programa
         else if (opcion==3) {
             printf("Saliendo del programa...\n");
         }
+        //Si ingresa un numero no valido, aparece este mensaje
         else {
             printf("Opcion no valida, intente de nuevo.\n");
             printf("--------------------------------------\n");
