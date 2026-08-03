@@ -1,6 +1,6 @@
 #ifndef T2_S2_GABRIELAP_62511124_COLABANCO_H
 #define T2_S2_GABRIELAP_62511124_COLABANCO_H
-
+//Gabriela Portillo 62511124
 #include <stdio.h>
 #include <stdlib.h>
 

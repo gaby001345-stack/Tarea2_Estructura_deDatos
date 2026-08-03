@@ -1,5 +1,5 @@
 #include "ColaDato.h"
-
+//Gabriela Portillo 62511124
 int main() {
     Cola miCola =crearCola();
     int opcion =0;

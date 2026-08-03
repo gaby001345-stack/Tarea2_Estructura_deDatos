@@ -1,5 +1,5 @@
 #include "PilaRec.h"
-
+//Gabriela Portillo 62511124
 int main() {
     Pila miPila = crearPila();
    //Me ayudara a ingresar y guardar el numero en la pila y una vez que

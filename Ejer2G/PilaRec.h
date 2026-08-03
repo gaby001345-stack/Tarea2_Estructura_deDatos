@@ -1,6 +1,6 @@
 #ifndef T2_S2_GABRIELAP_62511124_PILAREC_H
 #define T2_S2_GABRIELAP_62511124_PILAREC_H
-
+//Gabriela Portillo 62511124
 #include "../Ejer1G/PilaEst.h"
 
 // Pedir datos al usuario usando recursividad en lugar de bucles
